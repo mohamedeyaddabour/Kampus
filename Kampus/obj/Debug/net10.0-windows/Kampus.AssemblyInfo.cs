@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Kampus")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7acccb0a783600016aa2ceafbcb6c8d788c28c0c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+765d57c0e113e8d898a40cc8af3bc8f21831adad")]
 [assembly: System.Reflection.AssemblyProductAttribute("Kampus")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Kampus")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

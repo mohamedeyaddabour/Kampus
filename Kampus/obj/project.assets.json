@@ -126,11 +126,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Final Project\\Kampus\\Kampus.csproj",
+      "projectUniqueName": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App\\Kampus\\Kampus.csproj",
       "projectName": "Kampus",
-      "projectPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Final Project\\Kampus\\Kampus.csproj",
+      "projectPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App\\Kampus\\Kampus.csproj",
       "packagesPath": "C:\\Users\\Mohamed\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Final Project\\Kampus\\obj\\",
+      "outputPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App\\Kampus\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Mohamed\\AppData\\Roaming\\NuGet\\NuGet.Config",
