@@ -127,10 +127,5 @@ The starting information comes from public Karabük University pages, including 
 
 ---
 
-## License
-
-Add the license for this project here.
-
----
 
 <p align="center">Made for the students of Karabük University</p>
