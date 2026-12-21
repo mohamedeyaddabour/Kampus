@@ -117,12 +117,12 @@ namespace Kampus
             // Account
             CardPanel account = Ui.Card(360, 210);
             account.Controls.Add(Ui.Heading("Account", 24, 22));
-            Label signedIn = Ui.Lbl("Signed in as " + AppSettings.Email, Theme.SmallFont, Theme.TextMuted, 24, 62);
+            Label signedIn = Ui.Lbl("Signed in as " + AppSettings.Email + (AppSettings.IsAdmin ? " (administrator)" : ""), Theme.SmallFont, Theme.TextMuted, 24, 62);
             signedIn.AutoSize = false;
             signedIn.AutoEllipsis = true;
             signedIn.Size = new Size(300, 18);
             Guna2Button changePassword = Ui.OutlineButton("Change password", 24, 92, 300);
-            changePassword.Click += (s, e) => MessageBox.Show("Password change will be connected to the database later.");
+            changePassword.Click += (s, e) => ChangePassword();
             Guna2Button signOut = Ui.DangerButton("Sign out", 24, 146, 300);
             signOut.Click += (s, e) => onSignOut();
             account.Controls.Add(signedIn);
@@ -161,21 +161,22 @@ namespace Kampus
                 return;
             }
 
-            if (!mail.Contains("@") || !mail.Contains("."))
+            if (!AuthService.IsValidEmail(mail))
             {
                 Warn("Please enter a valid email address.", "Invalid email");
                 emailBox.Focus();
                 return;
             }
 
-            if (departmentBox.SelectedIndex < 0)
+            // Administrator accounts have no faculty or year in the lists, so they may leave them as they are
+            if (departmentBox.SelectedIndex < 0 && !AppSettings.IsAdmin)
             {
                 Warn("Please choose your faculty or department.", "Missing information");
                 departmentBox.Focus();
                 return;
             }
 
-            if (yearBox.SelectedIndex < 0)
+            if (yearBox.SelectedIndex < 0 && !AppSettings.IsAdmin)
             {
                 Warn("Please choose your year.", "Missing information");
                 yearBox.Focus();
@@ -191,8 +192,8 @@ namespace Kampus
             AppSettings.DisplayName = name;
             AppSettings.StudentNumber = number;
             AppSettings.Email = mail;
-            AppSettings.Department = departmentBox.SelectedItem.ToString();
-            AppSettings.Year = yearBox.SelectedItem.ToString();
+            if (departmentBox.SelectedIndex >= 0) AppSettings.Department = departmentBox.SelectedItem.ToString();
+            if (yearBox.SelectedIndex >= 0) AppSettings.Year = yearBox.SelectedItem.ToString();
             AppSettings.Interests = string.Join(", ", chosen);
             AppSettings.NewPosts = newPostsOff.Checked ? AppSettings.NewPostsOff
                 : newPostsDepartment.Checked ? AppSettings.NewPostsDepartment
@@ -211,7 +212,17 @@ namespace Kampus
             }
             else
             {
-                Warn("Your settings could not be saved. Please try again.", "Settings");
+                Warn(string.IsNullOrEmpty(AppSettings.LastError)
+                    ? "Your settings could not be saved. Please try again."
+                    : AppSettings.LastError, "Settings");
+            }
+        }
+
+        private void ChangePassword()
+        {
+            using (ChangePasswordForm dialog = new ChangePasswordForm())
+            {
+                dialog.ShowDialog(FindForm());
             }
         }
 

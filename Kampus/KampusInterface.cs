@@ -22,17 +22,21 @@ namespace Kampus
         private ContextMenuStrip navPopup;
         private ContextMenuStrip profileMenu;
 
-        public KampusInterface()
+        private readonly LoginForm loginForm;   // hidden while this window is open
+        private bool loggingOut = false;
+
+        public KampusInterface(LoginForm loginForm)
         {
+            this.loginForm = loginForm;
             InitializeComponent();   // created by KampusInterface.Designer.cs
-            AppSettings.Load();
 
             // Window and taskbar icon (Assets\app.ico next to the .exe)
             string iconPath = Ui.Asset("app.ico");
             if (File.Exists(iconPath)) Icon = new Icon(iconPath);
 
             BuildLayout();
-            ShowLogin();             // the app starts on the login screen
+            LayoutNavbar(navbar);
+            NavigateTo("dashboard");   // the student is already logged in (LoginForm did that)
         }
 
         private void BuildLayout()
@@ -48,7 +52,6 @@ namespace Kampus
             navPopup = BuildNavPopup();
             profileMenu = BuildProfileMenu();
             navbar = BuildNavbar();
-            navbar.Visible = false;
 
             // Docking rule: the Fill panel is added first, then the Top panel
             Controls.Add(contentPanel);
@@ -253,7 +256,7 @@ namespace Kampus
             AddPageItem(menu, "Settings", "settings");
             AddPageItem(menu, "Help & contacts", "help");
             menu.Items.Add(new ToolStripSeparator());
-            menu.Items.Add(MenuItem("Logout", ShowLogin, Theme.Danger));
+            menu.Items.Add(MenuItem("Logout", Logout, Theme.Danger));
             return menu;
         }
 
@@ -297,7 +300,7 @@ namespace Kampus
                 case "map": return new CampusMapPage();
                 case "help": return new HelpPage();
                 case "profile": return new ProfilePage(() => NavigateTo("settings"));
-                case "settings": return new SettingsPage(ShowLogin, RefreshProfileMenu);
+                case "settings": return new SettingsPage(Logout, RefreshProfileMenu);
                 default: return new DashboardPage();
             }
         }
@@ -318,24 +321,23 @@ namespace Kampus
             Ui.DisposeLater(this, previous);
         }
 
-        // ---------- Login flow ----------
+        // ---------- Logout and closing ----------
 
-        private void ShowLogin()
+        // Logout: show the login form again and close this window
+        private void Logout()
         {
-            navbar.Visible = false;
-            ShowPage(new LoginPage(OnLoggedIn, ShowRegister));
+            loggingOut = true;
+            Session.End();
+            AppSettings.Reset();
+            loginForm.ShowAgain();
+            Close();
         }
 
-        private void ShowRegister()
+        // Closing this window with the X button ends the whole application
+        // (the login form is only hidden, so it would keep the program running)
+        private void KampusInterface_FormClosed(object sender, FormClosedEventArgs e)
         {
-            ShowPage(new RegisterPage(ShowLogin));
-        }
-
-        private void OnLoggedIn()
-        {
-            navbar.Visible = true;
-            LayoutNavbar(navbar);
-            NavigateTo("dashboard");
+            if (!loggingOut) Application.Exit();
         }
     }
 }
