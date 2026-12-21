@@ -1,12 +1,105 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\kampus\\auth\\adminsetupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\auth\\adminsetupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\visual programming\\kampus app v3\\kampus-stage3\\kampus-app\\kampus\\auth\\adminsetupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\auth\\adminsetupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\visual programming\\kampus app v3\\kampus-stage3\\kampus-app\\kampus\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\kampus\\kampusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\kampusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\visual programming\\kampus app v3\\kampus-stage3\\kampus-app\\kampus\\kampusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\kampusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminSetupForm.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Auth\\AdminSetupForm.cs",
+              "RelativeDocumentMoniker": "Kampus\\Auth\\AdminSetupForm.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Auth\\AdminSetupForm.cs",
+              "RelativeToolTip": "Kampus\\Auth\\AdminSetupForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAD4vzIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T16:44:32.473Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminSetupForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Auth\\AdminSetupForm.cs",
+              "RelativeDocumentMoniker": "Kampus\\Auth\\AdminSetupForm.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Auth\\AdminSetupForm.cs [Design]",
+              "RelativeToolTip": "Kampus\\Auth\\AdminSetupForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T16:40:08.451Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Program.cs",
+              "RelativeDocumentMoniker": "Kampus\\Program.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Program.cs",
+              "RelativeToolTip": "Kampus\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T16:36:41.135Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "KampusInterface.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\KampusInterface.cs",
+              "RelativeDocumentMoniker": "Kampus\\KampusInterface.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\KampusInterface.cs [Projeto]",
+              "RelativeToolTip": "Kampus\\KampusInterface.cs [Projeto]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T16:36:01.833Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "KampusInterface.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\KampusInterface.cs",
+              "RelativeDocumentMoniker": "Kampus\\KampusInterface.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\KampusInterface.cs",
+              "RelativeToolTip": "Kampus\\KampusInterface.cs",
+              "ViewState": "AgIAADQBAAAAAAAAAAAAwEYBAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T16:36:00.041Z",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

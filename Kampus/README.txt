@@ -4,7 +4,7 @@ WHERE THINGS ARE
   KampusInterface.cs        Main window: navbar, menus, page switching, login flow
   Core/                     Theme (colors), Ui (shared controls), AppSettings (student settings)
   Controls/                 CardPanel, ResponsiveGrid (layout), MenuRenderer, ProfileHeader
-  Auth/                     Login and register pages
+  Auth/                     LoginForm, RegisterForm, AdminSetupForm, ChangePasswordForm (Designer forms) and BrandPanel
   Pages/                    One page per feature. CrudPage.cs is the shared list page
                             (search, add, edit, delete). Each feature page only describes its fields.
   Dialogs/                  RecordEditor (the create/edit window), PostDetailDialog (post and replies),
