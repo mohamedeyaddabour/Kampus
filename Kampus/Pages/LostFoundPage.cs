@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Windows.Forms;
 
 namespace Kampus
 {
@@ -10,6 +11,12 @@ namespace Kampus
         {
         }
 
+        // Add and edit use the designed LostItemForm window
+        protected override Form CreateDesignedDialog(LostItem item)
+        {
+            return new LostItemForm(item);
+        }
+
         protected override string Heading { get { return "Lost & found"; } }
         protected override string Subheading { get { return "Report lost things and things you have found."; } }
         protected override string ItemName { get { return "lost or found item"; } }

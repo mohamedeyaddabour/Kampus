@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Windows.Forms;
 
 namespace Kampus
 {
@@ -10,6 +11,12 @@ namespace Kampus
         {
         }
 
+        // Add and edit use the designed CourseClassForm window
+        protected override Form CreateDesignedDialog(CourseClass item)
+        {
+            return new CourseClassForm(item);
+        }
+
         protected override string Heading { get { return "Class schedule"; } }
         protected override string Subheading { get { return "Your weekly timetable."; } }
         protected override string ItemName { get { return "class"; } }

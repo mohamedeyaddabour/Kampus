@@ -1,5 +1,6 @@
 {
   "Version": 1,
+<<<<<<< Updated upstream
   "WorkspaceRootPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\",
   "Documents": [
     {
@@ -21,6 +22,85 @@
     {
       "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\visual programming\\kampus app v3\\kampus-stage3\\kampus-app\\kampus\\kampusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\kampusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+=======
+  "WorkspaceRootPath": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\kampus\\dialogs\\announcementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\dialogs\\announcementform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\kampus\\dialogs\\postdetaildialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\dialogs\\postdetaildialog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\kampus\\dialogs\\recordeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\dialogs\\recordeditor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\kampus\\auth\\adminsetupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\auth\\adminsetupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\auth\\adminsetupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\auth\\adminsetupform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\kampus\\kampusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\kampusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\kampusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\kampusinterface.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\schedulepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\schedulepage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\announcementspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\announcementspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\cafeteriapage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\cafeteriapage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\campusmappage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\campusmappage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\eventspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\eventspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\librarypage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\librarypage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\lostfoundpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\lostfoundpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\notificationspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\notificationspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\postspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\postspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\problemspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\problemspage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|c:\\users\\mohamed\\documents\\10010101101\\visual programming\\project\\kampus\\kampus\\pages\\transportpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C69139F5-B43C-9A77-FF99-CD35CFC1A5FF}|Kampus\\Kampus.csproj|solutionrelative:kampus\\pages\\transportpage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+>>>>>>> Stashed changes
     }
   ],
   "DocumentGroupContainers": [
@@ -30,6 +110,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
+<<<<<<< Updated upstream
           "SelectedChildIndex": 1,
           "Children": [
             {
@@ -39,6 +120,197 @@
               "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Auth\\AdminSetupForm.cs",
               "RelativeDocumentMoniker": "Kampus\\Auth\\AdminSetupForm.cs",
               "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Auth\\AdminSetupForm.cs",
+=======
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "LibraryPage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\LibraryPage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\LibraryPage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\LibraryPage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\LibraryPage.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:25.968Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EventsPage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\EventsPage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\EventsPage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\EventsPage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\EventsPage.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:25.781Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CampusMapPage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\CampusMapPage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\CampusMapPage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\CampusMapPage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\CampusMapPage.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:25.39Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CafeteriaPage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\CafeteriaPage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\CafeteriaPage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\CafeteriaPage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\CafeteriaPage.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:25.133Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AnnouncementsPage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\AnnouncementsPage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\AnnouncementsPage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\AnnouncementsPage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\AnnouncementsPage.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:25.04Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SchedulePage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\SchedulePage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\SchedulePage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\SchedulePage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\SchedulePage.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:24.211Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AnnouncementForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Dialogs\\AnnouncementForm.cs",
+              "RelativeDocumentMoniker": "Kampus\\Dialogs\\AnnouncementForm.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Dialogs\\AnnouncementForm.cs [Design]",
+              "RelativeToolTip": "Kampus\\Dialogs\\AnnouncementForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:23:49.149Z",
+              "EditorCaption": " [Design]",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TransportPage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\TransportPage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\TransportPage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\TransportPage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\TransportPage.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:26.463Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProblemsPage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\ProblemsPage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\ProblemsPage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\ProblemsPage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\ProblemsPage.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:26.345Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PostsPage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\PostsPage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\PostsPage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\PostsPage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\PostsPage.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:26.254Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "NotificationsPage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\NotificationsPage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\NotificationsPage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\NotificationsPage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\NotificationsPage.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:26.157Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "LostFoundPage.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\LostFoundPage.cs",
+              "RelativeDocumentMoniker": "Kampus\\Pages\\LostFoundPage.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Pages\\LostFoundPage.cs",
+              "RelativeToolTip": "Kampus\\Pages\\LostFoundPage.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAMBUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T19:25:26.058Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PostDetailDialog.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Dialogs\\PostDetailDialog.cs",
+              "RelativeDocumentMoniker": "Kampus\\Dialogs\\PostDetailDialog.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Dialogs\\PostDetailDialog.cs [Design]",
+              "RelativeToolTip": "Kampus\\Dialogs\\PostDetailDialog.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T18:45:29.894Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RecordEditor.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Dialogs\\RecordEditor.cs",
+              "RelativeDocumentMoniker": "Kampus\\Dialogs\\RecordEditor.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Dialogs\\RecordEditor.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Dialogs\\RecordEditor.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T18:45:28.191Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AdminSetupForm.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Auth\\AdminSetupForm.cs",
+              "RelativeDocumentMoniker": "Kampus\\Auth\\AdminSetupForm.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Auth\\AdminSetupForm.cs",
+>>>>>>> Stashed changes
               "RelativeToolTip": "Kampus\\Auth\\AdminSetupForm.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAD4vzIAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -48,6 +320,7 @@
             },
             {
               "$type": "Document",
+<<<<<<< Updated upstream
               "DocumentIndex": 0,
               "Title": "AdminSetupForm.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Auth\\AdminSetupForm.cs",
@@ -57,15 +330,33 @@
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T16:40:08.451Z",
               "EditorCaption": " [Design]",
+=======
+              "DocumentIndex": 3,
+              "Title": "AdminSetupForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Auth\\AdminSetupForm.cs",
+              "RelativeDocumentMoniker": "Kampus\\Auth\\AdminSetupForm.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Auth\\AdminSetupForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Auth\\AdminSetupForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-21T16:40:08.451Z",
+>>>>>>> Stashed changes
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
+<<<<<<< Updated upstream
               "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Program.cs",
               "RelativeDocumentMoniker": "Kampus\\Program.cs",
               "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Program.cs",
+=======
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Program.cs",
+              "RelativeDocumentMoniker": "Kampus\\Program.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Program.cs",
+>>>>>>> Stashed changes
               "RelativeToolTip": "Kampus\\Program.cs",
               "ViewState": "AgIAAAgAAAAAAAAAAAAxwCkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
@@ -74,23 +365,40 @@
             },
             {
               "$type": "Document",
+<<<<<<< Updated upstream
               "DocumentIndex": 3,
               "Title": "KampusInterface.cs [Projeto]",
               "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\KampusInterface.cs",
               "RelativeDocumentMoniker": "Kampus\\KampusInterface.cs",
               "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\KampusInterface.cs [Projeto]",
               "RelativeToolTip": "Kampus\\KampusInterface.cs [Projeto]",
+=======
+              "DocumentIndex": 6,
+              "Title": "KampusInterface.cs [Projeto]",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\KampusInterface.cs",
+              "RelativeDocumentMoniker": "Kampus\\KampusInterface.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\KampusInterface.cs [Projeto]",
+              "RelativeToolTip": "..\\..\\..\\..\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\KampusInterface.cs [Projeto]",
+>>>>>>> Stashed changes
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-21T16:36:01.833Z",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
+<<<<<<< Updated upstream
               "DocumentIndex": 4,
               "Title": "KampusInterface.cs",
               "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\KampusInterface.cs",
               "RelativeDocumentMoniker": "Kampus\\KampusInterface.cs",
               "ToolTip": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\KampusInterface.cs",
+=======
+              "DocumentIndex": 7,
+              "Title": "KampusInterface.cs",
+              "DocumentMoniker": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\KampusInterface.cs",
+              "RelativeDocumentMoniker": "Kampus\\KampusInterface.cs",
+              "ToolTip": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\KampusInterface.cs",
+>>>>>>> Stashed changes
               "RelativeToolTip": "Kampus\\KampusInterface.cs",
               "ViewState": "AgIAADQBAAAAAAAAAAAAwEYBAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",

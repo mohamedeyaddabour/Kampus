@@ -10,6 +10,12 @@ namespace Kampus
         {
         }
 
+        // Add and edit use the designed TransportRouteForm window
+        protected override Form CreateDesignedDialog(TransportRoute item)
+        {
+            return new TransportRouteForm(item);
+        }
+
         protected override string Heading { get { return "Transport"; } }
         protected override string Subheading { get { return "Buses and minibuses that serve the campus."; } }
         protected override string ItemName { get { return "route"; } }

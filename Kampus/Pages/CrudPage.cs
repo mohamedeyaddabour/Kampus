@@ -8,7 +8,7 @@ using Guna.UI2.WinForms;
 namespace Kampus
 {
     // Shared list page: search, add, edit, delete. A feature page only describes its fields and cards.
-    public abstract class CrudPage<T> : UserControl where T : class, IEntity
+    public abstract class CrudPage<T> : UserControl where T : class, IEntity, new()
     {
         // A button shown on each card, for example "Open" or "Open in Maps"
         protected sealed class CardAction
@@ -225,16 +225,40 @@ namespace Kampus
             }
         }
 
-        private bool ShowEditor(string title, T existing, out T result)
-        {
-            result = null;
-            using (RecordEditor editor = new RecordEditor(title, Fields, existing == null ? null : ToValues(existing)))
-            {
-                if (editor.ShowDialog(FindForm()) != DialogResult.OK) return false;
+        // A page with a designed (drag-and-drop) window returns it here.
+        // Return null to use the generic editor built from the Fields list.
+        protected virtual Form CreateDesignedDialog(T item)
+        {
+            return null;
+        }
+
+        private bool ShowEditor(string title, T existing, out T result)
+        {
+            result = null;
+
+            // Designed window: it edits the record in place and returns OK only when saved
+            T designedTarget = existing ?? new T();
+            Form designed = CreateDesignedDialog(designedTarget);
+            if (designed != null)
+            {
+                using (designed)
+                {
+                    if (designed.ShowDialog(FindForm()) != DialogResult.OK) return false;
+                }
+
+                result = designedTarget;
+                return true;
+            }
+
+            // Otherwise the generic editor
+            using (RecordEditor editor = new RecordEditor(title, Fields, existing == null ? null : ToValues(existing)))
+            {
+                if (editor.ShowDialog(FindForm()) != DialogResult.OK) return false;
+
+                result = FromValues(editor.Values, existing);
+                return true;
+            }
+        }
 
-                result = FromValues(editor.Values, existing);
-                return true;
-            }
-        }
     }
 }

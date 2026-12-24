@@ -422,11 +422,19 @@
   "project": {
     "version": "1.0.0",
     "restore": {
+<<<<<<< Updated upstream
       "projectUniqueName": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Kampus.csproj",
       "projectName": "Kampus",
       "projectPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Kampus.csproj",
       "packagesPath": "C:\\Users\\Mohamed\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\obj\\",
+=======
+      "projectUniqueName": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Kampus.csproj",
+      "projectName": "Kampus",
+      "projectPath": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Kampus.csproj",
+      "packagesPath": "C:\\Users\\Mohamed\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\obj\\",
+>>>>>>> Stashed changes
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Mohamed\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using System.Windows.Forms;
 
 namespace Kampus
 {
@@ -9,6 +10,12 @@ namespace Kampus
         {
         }
 
+        // Add and edit use the designed ProblemForm window
+        protected override Form CreateDesignedDialog(Problem item)
+        {
+            return new ProblemForm(item);
+        }
+
         protected override string Heading { get { return "Problems & solutions"; } }
         protected override string Subheading { get { return "Common problems with ready-made solutions."; } }
         protected override string ItemName { get { return "problem"; } }

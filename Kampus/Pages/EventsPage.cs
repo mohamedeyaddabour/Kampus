@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using System.Windows.Forms;
 
 namespace Kampus
 {
@@ -9,6 +10,12 @@ namespace Kampus
         {
         }
 
+        // Add and edit use the designed EventForm window
+        protected override Form CreateDesignedDialog(CampusEvent item)
+        {
+            return new EventForm(item);
+        }
+
         protected override string Heading { get { return "Events"; } }
         protected override string Subheading { get { return "Campus events, workshops, talks and matches."; } }
         protected override string ItemName { get { return "event"; } }

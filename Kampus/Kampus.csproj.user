@@ -4,6 +4,12 @@
     <Compile Update="Auth\AdminSetupForm.cs">
       <SubType>Form</SubType>
     </Compile>
+<<<<<<< Updated upstream
+=======
+    <Compile Update="Auth\AuthPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+>>>>>>> Stashed changes
     <Compile Update="Auth\BrandPanel.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -13,15 +19,28 @@
     <Compile Update="Auth\LoginForm.cs">
       <SubType>Form</SubType>
     </Compile>
+<<<<<<< Updated upstream
     <Compile Update="Auth\RegisterForm.cs">
       <SubType>Form</SubType>
     </Compile>
+=======
+    <Compile Update="Auth\LoginPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Auth\RegisterForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Auth\RegisterPage.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+>>>>>>> Stashed changes
     <Compile Update="Controls\CardPanel.cs">
       <SubType>Component</SubType>
     </Compile>
     <Compile Update="Controls\ProfileHeader.cs">
       <SubType>Component</SubType>
     </Compile>
+<<<<<<< Updated upstream
     <Compile Update="Controls\ResponsiveGrid.cs">
       <SubType>Component</SubType>
     </Compile>
@@ -31,6 +50,53 @@
     <Compile Update="Dialogs\RecordEditor.cs">
       <SubType>Form</SubType>
     </Compile>
+=======
+    <Compile Update="Controls\RecordCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="Controls\ResponsiveGrid.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Dialogs\AnnouncementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\BuildingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\CourseClassForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\EventForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\LibraryBookingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\LostItemForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\MealDayForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\PostDetailDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\PostDetailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\PostForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\ProblemForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\RecordEditor.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Dialogs\TransportRouteForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+>>>>>>> Stashed changes
     <Compile Update="KampusInterface.cs">
       <SubType>Form</SubType>
     </Compile>

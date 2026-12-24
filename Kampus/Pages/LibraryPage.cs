@@ -11,6 +11,12 @@ namespace Kampus
         {
         }
 
+        // Add and edit use the designed LibraryBookingForm window
+        protected override Form CreateDesignedDialog(LibraryBooking item)
+        {
+            return new LibraryBookingForm(item);
+        }
+
         protected override string Heading { get { return "Library & study rooms"; } }
         protected override string Subheading { get { return "Book a study room and keep track of your bookings."; } }
         protected override string ItemName { get { return "booking"; } }

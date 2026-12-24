@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using System.Windows.Forms;
 
 namespace Kampus
 {
@@ -9,6 +10,12 @@ namespace Kampus
         {
         }
 
+        // Add and edit use the designed AnnouncementForm window
+        protected override Form CreateDesignedDialog(Announcement item)
+        {
+            return new AnnouncementForm(item);
+        }
+
         protected override string Heading { get { return "Announcements"; } }
         protected override string Subheading { get { return "Official news and notices for students."; } }
         protected override string ItemName { get { return "announcement"; } }

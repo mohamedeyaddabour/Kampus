@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Windows.Forms;
 
 namespace Kampus
 {
@@ -10,6 +11,19 @@ namespace Kampus
         {
         }
 
+        // Add and edit use the designed PostForm window
+        protected override Form CreateDesignedDialog(Post item)
+        {
+            // The author is the signed-in student's profile name. The post window has no author box,
+            // so the name is filled in here for a new post (edits keep the original author).
+            if (item.Id == 0 && string.IsNullOrWhiteSpace(item.Author))
+            {
+                item.Author = AppSettings.DisplayName;
+            }
+
+            return new PostForm(item);
+        }
+
         protected override string Heading { get { return "Community posts"; } }
         protected override string Subheading { get { return "Ask questions, share news and help other students."; } }
         protected override string ItemName { get { return "post"; } }
@@ -84,7 +98,7 @@ namespace Kampus
 
         private void OpenPost(Post post)
         {
-            using (PostDetailDialog dialog = new PostDetailDialog(post))
+            using (PostDetailForm dialog = new PostDetailForm(post))
             {
                 dialog.ShowDialog(FindForm());
                 if (dialog.Changed)

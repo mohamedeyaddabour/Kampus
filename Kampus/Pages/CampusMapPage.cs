@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using System.Windows.Forms;
 
 namespace Kampus
 {
@@ -9,6 +10,12 @@ namespace Kampus
         {
         }
 
+        // Add and edit use the designed BuildingForm window
+        protected override Form CreateDesignedDialog(Building item)
+        {
+            return new BuildingForm(item);
+        }
+
         protected override string Heading { get { return "Campus map"; } }
         protected override string Subheading { get { return "Buildings and places on the Karabük University campus."; } }
         protected override string ItemName { get { return "place"; } }

@@ -11,6 +11,12 @@ namespace Kampus
         {
         }
 
+        // Add and edit use the designed MealDayForm window
+        protected override Form CreateDesignedDialog(MealDay item)
+        {
+            return new MealDayForm(item);
+        }
+
         protected override string Heading { get { return "Cafeteria menu"; } }
         protected override string Subheading { get { return "Weekly lunch menu from the central cafeteria."; } }
         protected override string ItemName { get { return "menu day"; } }
