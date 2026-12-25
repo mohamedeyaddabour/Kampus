@@ -31,7 +31,7 @@ every signed-in account can change its own password.
 **How it is enforced.** `Students.IsAdmin` (0/1) holds the role. Shared-data repositories set `AdminOnlyWrites`,
 and `SqliteRepository` then calls `Authorization.RequireAdmin()` at the start of every add, update and delete,
 inside the same transaction. That check reads `IsAdmin` from the database for the signed-in account, so:
-- hiding buttons in the UI is only a convenience (`CrudPage` asks the repository whether writes need an admin);
+- hiding buttons in the UI is only a convenience (the list pages show Add/Edit/Delete only for admins on admin-only data);
 - a modified client that claims to be an admin is refused (`Session.IsAdmin` is never trusted);
 - removing someone's admin role in the database takes effect immediately, even during their session;
 - a student gets a clear message (`PermissionException`), and the permission is checked before the input is validated.
@@ -42,7 +42,7 @@ inside the same transaction. That check reads `IsAdmin` from the database for th
 - takes the email and password from the person setting the application up: no default account and no password in the code;
 - stores the password as a PBKDF2 hash, applies the normal password rules, and gives the account a generated unique
   number (`ADMIN-001`), the department "Administration" and the year "Staff";
-- is called only from the setup window (`Dialogs/AdminSetupDialog.cs`), which `Program.Main` shows when
+- is called only from the setup window (`Auth/AdminSetupForm.cs`), which `Program.Main` shows when
   `AuthService.AdminExists()` is false. Registration can never create an admin, and the settings screen cannot change the role.
 
 **Recovery and extra administrators (done outside the app, with DB Browser for SQLite).** The app has no screen for
@@ -72,17 +72,17 @@ each other. The session stays signed in. Registration and administrator setup us
 - `Data/Database/Authorization.cs` – role check against the database, `PermissionException`, `IWriteProtected`
 - `Auth/AuthService.cs`, `Auth/PasswordHasher.cs` – register, login, change password, first administrator, PBKDF2
 - `Core/Session.cs` – the signed-in account and its role (for the interface only)
-- `Dialogs/ChangePasswordDialog.cs`, `Dialogs/AdminSetupDialog.cs`
+- `Auth/ChangePasswordForm.cs`, `Auth/AdminSetupForm.cs`
 - `Models/Student.cs`
 - `Kampus.Tests/` – test project; `DATABASE.md` – this file
 
 **Modified**
 - `Core/AppSettings.cs` – same properties; `Load()`/`Save()` use the database; read-only `IsAdmin`; `Reset()`, `LastError`
 - `Data/DataStore.cs` – database repositories instead of `InMemoryRepository`
-- `Auth/LoginPage.cs`, `Auth/RegisterPage.cs` – real login and registration
+- `Auth/LoginForm.cs`, `Auth/RegisterForm.cs` – real login and registration
 - `Program.cs` – initializes the database; shows the first-time administrator setup when needed
 - `KampusInterface.cs` – ends the session on logout; loads the account's settings and refreshes the profile menu on login
-- `Pages/CrudPage.cs` – database errors shown as messages; no Add/Edit/Delete for students on admin-only data; `CanModify`/`CanDelete` hooks
+- `Pages/*Page.cs` (list pages) – database errors shown as messages; no Add/Edit/Delete for students on admin-only data; owner rules per page
 - `Pages/PostsPage.cs`, `Pages/LostFoundPage.cs` – author edits; author or administrator deletes
 - `Pages/SettingsPage.cs` – working Change password; real save errors; "(administrator)" in the account card
 - `Pages/ProfilePage.cs` – administrators are labelled

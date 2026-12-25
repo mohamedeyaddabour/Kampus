@@ -1,14 +1,13 @@
 KAMPÜS - Karabük University student app (Windows Forms, C#)
 
 WHERE THINGS ARE
-  KampusInterface.cs        Main window: navbar, menus, page switching, login flow
-  Core/                     Theme (colors), Ui (shared controls), AppSettings (student settings)
-  Controls/                 CardPanel, ResponsiveGrid (layout), MenuRenderer, ProfileHeader
-  Auth/                     Login and register pages
-  Pages/                    One page per feature. CrudPage.cs is the shared list page
-                            (search, add, edit, delete). Each feature page only describes its fields.
-  Dialogs/                  RecordEditor (the create/edit window), PostDetailDialog (post and replies),
-                            FieldSpec (describes a field)
+  KampusInterface.cs        Main window (Designer form): navbar, menus, page switching, logout
+  Core/                     Theme (colors), Ui (a few small helpers), AppSettings (student settings)
+  Controls/                 CardPanel, RecordCard (one card), ActivityRow, ResponsiveGrid (layout), MenuRenderer
+  Auth/                     LoginForm, RegisterForm, AdminSetupForm, ChangePasswordForm (Designer forms) and BrandPanel
+  Pages/                    One Designer page per feature (XxxPage.cs + XxxPage.Designer.cs).
+                            The list pages show cards with search, add, edit, delete.
+  Dialogs/                  One Add/Edit form per record type (EventForm, PostForm, ...) and PostDetailForm (post and replies)
   Models/                   The data classes (Post, CampusEvent, CourseClass, Building, ...)
   Data/                     DataStore.cs (where the pages get data), IRepository.cs,
                             InMemoryRepository.cs, KbuData.cs (Karabük University starting data)

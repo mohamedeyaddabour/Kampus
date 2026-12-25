@@ -1,70 +1,164 @@
-using System.Collections.Generic;
-using System.Linq;
-using System.Windows.Forms;
-
-namespace Kampus
-{
-    public class TransportPage : CrudPage<TransportRoute>
-    {
-        public TransportPage() : base(DataStore.Routes)
-        {
-        }
-
-        protected override string Heading { get { return "Transport"; } }
-        protected override string Subheading { get { return "Buses and minibuses that serve the campus."; } }
-        protected override string ItemName { get { return "route"; } }
-        protected override string AddText { get { return "+ Add route"; } }
-
-        protected override Panel InfoPanel()
-        {
-            return Ui.Banner("Timetables change. Confirm the times with the operator before you travel.");
-        }
-
-        protected override FieldSpec[] Fields
-        {
-            get
-            {
-                return new[]
-                {
-                    new FieldSpec("Name", "Route name", FieldKind.Text, true),
-                    new FieldSpec("Operator", "Operator", FieldKind.Text, false),
-                    new FieldSpec("Stops", "Stops", FieldKind.Multiline, true),
-                    new FieldSpec("Times", "Departure times", FieldKind.Multiline, false),
-                    new FieldSpec("Notes", "Notes", FieldKind.Multiline, false)
-                };
-            }
-        }
-
-        protected override Dictionary<string, string> ToValues(TransportRoute item)
-        {
-            return new Dictionary<string, string>
-            {
-                { "Name", item.Name },
-                { "Operator", item.Operator },
-                { "Stops", item.Stops },
-                { "Times", item.Times },
-                { "Notes", item.Notes }
-            };
-        }
-
-        protected override TransportRoute FromValues(Dictionary<string, string> v, TransportRoute existing)
-        {
-            TransportRoute item = existing ?? new TransportRoute();
-            item.Name = v["Name"];
-            item.Operator = v["Operator"];
-            item.Stops = v["Stops"];
-            item.Times = v["Times"];
-            item.Notes = v["Notes"];
-            return item;
-        }
-
-        protected override string CardTitle(TransportRoute item) { return item.Name; }
-        protected override string CardMeta(TransportRoute item) { return item.Operator; }
-        protected override string CardBody(TransportRoute item) { return "Stops: " + item.Stops; }
-
-        protected override IEnumerable<TransportRoute> Sort(IEnumerable<TransportRoute> items)
-        {
-            return items.OrderBy(r => r.Name);
-        }
-    }
-}
+﻿using System;
+using System.Collections.Generic;
+using System.Windows.Forms;
+
+namespace Kampus
+{
+    // The Transport page: a list of cards with search. Only administrators may add, edit or delete (the database checks this too).
+    public partial class TransportPage : UserControl
+    {
+        public TransportPage()
+        {
+            InitializeComponent();
+        }
+
+        private void TransportPage_Load(object sender, EventArgs e)
+        {
+            if (DesignMode) return;   // the Designer must not read the database
+
+            btnAdd.Visible = Session.IsAdmin;
+            LoadCards();
+        }
+
+        // Typing in the search box shows only the matching cards
+        private void txtSearch_TextChanged(object sender, EventArgs e)
+        {
+            LoadCards();
+        }
+
+        // "+ Add route": open the form with a new empty route, save it if the student pressed Save
+        private void btnAdd_Click(object sender, EventArgs e)
+        {
+            TransportRoute newItem = new TransportRoute();
+
+            using (TransportRouteForm form = new TransportRouteForm(newItem))
+            {
+                if (form.ShowDialog(FindForm()) != DialogResult.OK) return;
+            }
+
+            try
+            {
+                DataStore.Routes.Add(newItem);
+            }
+            catch (DataAccessException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+            catch (InvalidOperationException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+
+            LoadCards();
+        }
+
+        // The "Edit" button of a card
+        private void card_EditClicked(object sender, EventArgs e)
+        {
+            RecordCard card = (RecordCard)sender;
+            TransportRoute item = DataStore.Routes.GetById(card.RecordId);
+            if (item == null) return;
+
+            using (TransportRouteForm form = new TransportRouteForm(item))
+            {
+                if (form.ShowDialog(FindForm()) != DialogResult.OK) return;
+            }
+
+            try
+            {
+                DataStore.Routes.Update(item);
+            }
+            catch (DataAccessException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+            catch (InvalidOperationException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+
+            LoadCards();
+        }
+
+        // The "Delete" button of a card
+        private void card_DeleteClicked(object sender, EventArgs e)
+        {
+            RecordCard card = (RecordCard)sender;
+
+            DialogResult answer = MessageBox.Show("Delete this route?", "Confirm delete",
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (answer != DialogResult.Yes) return;
+
+            try
+            {
+                DataStore.Routes.Delete(card.RecordId);
+            }
+            catch (DataAccessException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+            catch (InvalidOperationException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+
+            LoadCards();
+        }
+
+        // Rebuilds all cards from the database, using the text in the search box.
+        // The cards are created in code because there is one card per route (we do not know how many).
+        private void LoadCards()
+        {
+            string query = txtSearch.Text.Trim();
+            int shown = 0;
+
+            grid.ClearItems();
+
+            List<TransportRoute> items = new List<TransportRoute>(DataStore.Routes.GetAll());
+            items.Sort(Compare);
+
+            foreach (TransportRoute item in items)
+            {
+                string title = item.Name;
+                string meta = item.Operator;
+                string body = "Stops: " + item.Stops;
+
+                string allText = title + " " + meta + " " + body;
+                if (query.Length > 0 && allText.IndexOf(query, StringComparison.OrdinalIgnoreCase) < 0) continue;
+
+                bool canEdit = Session.IsAdmin;
+                bool canDelete = Session.IsAdmin;
+
+                RecordCard card = new RecordCard();
+                card.RecordId = item.Id;
+                card.SetText(title, meta, body);
+                card.ShowButtons("", canEdit, canDelete);
+                card.EditClicked += card_EditClicked;
+                card.DeleteClicked += card_DeleteClicked;
+
+                grid.AddItem(card);
+                shown++;
+            }
+
+            if (query.Length > 0) lblEmpty.Text = "No results for \"" + query + "\".";
+            else if (Session.IsAdmin) lblEmpty.Text = "Nothing here yet. Click \"+ Add route\" to create the first one.";
+            else lblEmpty.Text = "Nothing here yet.";
+            lblEmpty.Visible = shown == 0;
+
+            grid.Rearrange();
+        }
+
+        // Sort order of the cards (when two are equal: the older record first)
+        private static int Compare(TransportRoute a, TransportRoute b)
+        {
+            int result = string.Compare(a.Name, b.Name);
+            if (result == 0) result = a.Id.CompareTo(b.Id);
+            return result;
+        }
+
+        private void ShowSaveError(string message)
+        {
+            MessageBox.Show(message, "Could not save", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+        }
+    }
+}

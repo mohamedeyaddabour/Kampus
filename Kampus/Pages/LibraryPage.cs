@@ -1,83 +1,163 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Windows.Forms;
-
-namespace Kampus
-{
-    public class LibraryPage : CrudPage<LibraryBooking>
-    {
-        public LibraryPage() : base(DataStore.Bookings)
-        {
-        }
-
-        protected override string Heading { get { return "Library & study rooms"; } }
-        protected override string Subheading { get { return "Book a study room and keep track of your bookings."; } }
-        protected override string ItemName { get { return "booking"; } }
-        protected override string AddText { get { return "+ Book a room"; } }
-
-        protected override Panel InfoPanel()
-        {
-            return Ui.Banner("Library working hours are published on kutuphane.karabuk.edu.tr. " +
-                "Your bookings are saved in your account and only you can see them.");
-        }
-
-        protected override FieldSpec[] Fields
-        {
-            get
-            {
-                return new[]
-                {
-                    new FieldSpec("Room", "Room", FieldKind.Text, true),
-                    new FieldSpec("Date", "Date", FieldKind.Date, true),
-                    new FieldSpec("Start", "Start time", FieldKind.Time, true, null, "10:00"),
-                    new FieldSpec("End", "End time", FieldKind.Time, true, null, "12:00"),
-                    new FieldSpec("BookedBy", "Booked by", FieldKind.Text, true, null, AppSettings.DisplayName),
-                    new FieldSpec("Purpose", "Purpose", FieldKind.Text, false)
-                };
-            }
-        }
-
-        protected override Dictionary<string, string> ToValues(LibraryBooking item)
-        {
-            return new Dictionary<string, string>
-            {
-                { "Room", item.Room },
-                { "Date", FieldSpec.FromDate(item.Date) },
-                { "Start", FieldSpec.FromTime(item.Start) },
-                { "End", FieldSpec.FromTime(item.End) },
-                { "BookedBy", item.BookedBy },
-                { "Purpose", item.Purpose }
-            };
-        }
-
-        protected override LibraryBooking FromValues(Dictionary<string, string> v, LibraryBooking existing)
-        {
-            LibraryBooking item = existing ?? new LibraryBooking();
-            item.Room = v["Room"];
-            item.Date = FieldSpec.ToDate(v["Date"]);
-            item.Start = FieldSpec.ToTime(v["Start"]);
-            item.End = FieldSpec.ToTime(v["End"]);
-            item.BookedBy = v["BookedBy"];
-            item.Purpose = v["Purpose"];
-            return item;
-        }
-
-        protected override string CardTitle(LibraryBooking item) { return item.Room; }
-
-        protected override string CardMeta(LibraryBooking item)
-        {
-            return item.Date.ToString("dd MMM yyyy") + " | " + FieldSpec.FromTime(item.Start) + " - " + FieldSpec.FromTime(item.End);
-        }
-
-        protected override string CardBody(LibraryBooking item)
-        {
-            return "Booked by " + item.BookedBy + (item.Purpose.Length > 0 ? " - " + item.Purpose : "");
-        }
-
-        protected override IEnumerable<LibraryBooking> Sort(IEnumerable<LibraryBooking> items)
-        {
-            return items.OrderBy(b => b.Date).ThenBy(b => b.Start);
-        }
-    }
-}
+﻿using System;
+using System.Collections.Generic;
+using System.Windows.Forms;
+
+namespace Kampus
+{
+    // The Library & study rooms page: a list of cards with search. Every student sees and manages only their own records.
+    public partial class LibraryPage : UserControl
+    {
+        public LibraryPage()
+        {
+            InitializeComponent();
+        }
+
+        private void LibraryPage_Load(object sender, EventArgs e)
+        {
+            if (DesignMode) return;   // the Designer must not read the database
+
+            LoadCards();
+        }
+
+        // Typing in the search box shows only the matching cards
+        private void txtSearch_TextChanged(object sender, EventArgs e)
+        {
+            LoadCards();
+        }
+
+        // "+ Book a room": open the form with a new empty booking, save it if the student pressed Save
+        private void btnAdd_Click(object sender, EventArgs e)
+        {
+            LibraryBooking newItem = new LibraryBooking();
+
+            using (LibraryBookingForm form = new LibraryBookingForm(newItem))
+            {
+                if (form.ShowDialog(FindForm()) != DialogResult.OK) return;
+            }
+
+            try
+            {
+                DataStore.Bookings.Add(newItem);
+            }
+            catch (DataAccessException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+            catch (InvalidOperationException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+
+            LoadCards();
+        }
+
+        // The "Edit" button of a card
+        private void card_EditClicked(object sender, EventArgs e)
+        {
+            RecordCard card = (RecordCard)sender;
+            LibraryBooking item = DataStore.Bookings.GetById(card.RecordId);
+            if (item == null) return;
+
+            using (LibraryBookingForm form = new LibraryBookingForm(item))
+            {
+                if (form.ShowDialog(FindForm()) != DialogResult.OK) return;
+            }
+
+            try
+            {
+                DataStore.Bookings.Update(item);
+            }
+            catch (DataAccessException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+            catch (InvalidOperationException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+
+            LoadCards();
+        }
+
+        // The "Delete" button of a card
+        private void card_DeleteClicked(object sender, EventArgs e)
+        {
+            RecordCard card = (RecordCard)sender;
+
+            DialogResult answer = MessageBox.Show("Delete this booking?", "Confirm delete",
+                MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (answer != DialogResult.Yes) return;
+
+            try
+            {
+                DataStore.Bookings.Delete(card.RecordId);
+            }
+            catch (DataAccessException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+            catch (InvalidOperationException ex)
+            {
+                ShowSaveError(ex.Message);
+            }
+
+            LoadCards();
+        }
+
+        // Rebuilds all cards from the database, using the text in the search box.
+        // The cards are created in code because there is one card per booking (we do not know how many).
+        private void LoadCards()
+        {
+            string query = txtSearch.Text.Trim();
+            int shown = 0;
+
+            grid.ClearItems();
+
+            List<LibraryBooking> items = new List<LibraryBooking>(DataStore.Bookings.GetAll());
+            items.Sort(Compare);
+
+            foreach (LibraryBooking item in items)
+            {
+                string title = item.Room;
+                string meta = item.Date.ToString("dd MMM yyyy") + " | " + item.Start.ToString(@"hh\:mm") + " - " + item.End.ToString(@"hh\:mm");
+                string body = "Booked by " + item.BookedBy + (item.Purpose.Length > 0 ? " - " + item.Purpose : "");
+
+                string allText = title + " " + meta + " " + body;
+                if (query.Length > 0 && allText.IndexOf(query, StringComparison.OrdinalIgnoreCase) < 0) continue;
+
+                bool canEdit = true;
+                bool canDelete = true;
+
+                RecordCard card = new RecordCard();
+                card.RecordId = item.Id;
+                card.SetText(title, meta, body);
+                card.ShowButtons("", canEdit, canDelete);
+                card.EditClicked += card_EditClicked;
+                card.DeleteClicked += card_DeleteClicked;
+
+                grid.AddItem(card);
+                shown++;
+            }
+
+            if (query.Length > 0) lblEmpty.Text = "No results for \"" + query + "\".";
+            else lblEmpty.Text = "Nothing here yet. Click \"+ Book a room\" to create the first one.";
+            lblEmpty.Visible = shown == 0;
+
+            grid.Rearrange();
+        }
+
+        // Sort order of the cards (when two are equal: the older record first)
+        private static int Compare(LibraryBooking a, LibraryBooking b)
+        {
+            int result = a.Date.CompareTo(b.Date);
+            if (result == 0) result = a.Start.CompareTo(b.Start);
+            if (result == 0) result = a.Id.CompareTo(b.Id);
+            return result;
+        }
+
+        private void ShowSaveError(string message)
+        {
+            MessageBox.Show(message, "Could not save", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+        }
+    }
+}
