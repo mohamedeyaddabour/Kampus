@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "feie6F6kC84=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Mohamed\\Desktop\\Kampus\\Kampus\\Kampus.Tests\\Kampus.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Mohamed\\.nuget\\packages\\guna.ui2.winforms\\2.0.5.1\\guna.ui2.winforms.2.0.5.1.nupkg.sha512",
+    "C:\\Users\\Mohamed\\.nuget\\packages\\microsoft.data.sqlite\\11.0.1\\microsoft.data.sqlite.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed\\.nuget\\packages\\microsoft.data.sqlite.core\\11.0.1\\microsoft.data.sqlite.core.11.0.1.nupkg.sha512",
+    "C:\\Users\\Mohamed\\.nuget\\packages\\sqlite\\3.53.4\\sqlite.3.53.4.nupkg.sha512",
+    "C:\\Users\\Mohamed\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\3.0.5\\sqlitepclraw.bundle_e_sqlite3.3.0.5.nupkg.sha512",
+    "C:\\Users\\Mohamed\\.nuget\\packages\\sqlitepclraw.config.e_sqlite3\\3.0.5\\sqlitepclraw.config.e_sqlite3.3.0.5.nupkg.sha512",
+    "C:\\Users\\Mohamed\\.nuget\\packages\\sqlitepclraw.core\\3.0.5\\sqlitepclraw.core.3.0.5.nupkg.sha512",
+    "C:\\Users\\Mohamed\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\3.0.5\\sqlitepclraw.provider.e_sqlite3.3.0.5.nupkg.sha512",
+    "C:\\Users\\Mohamed\\.nuget\\packages\\system.codedom\\10.0.14\\system.codedom.10.0.14.nupkg.sha512",
+    "C:\\Users\\Mohamed\\.nuget\\packages\\system.management\\10.0.14\\system.management.10.0.14.nupkg.sha512"
+  ],
+  "logs": []
+}

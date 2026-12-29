@@ -1,31 +1,17 @@
 {
   "format": 1,
   "restore": {
-<<<<<<< Updated upstream
-    "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Kampus.csproj": {}
+    "C:\\Users\\Mohamed\\Desktop\\Kampus\\Kampus\\Kampus\\Kampus.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Kampus.csproj": {
+    "C:\\Users\\Mohamed\\Desktop\\Kampus\\Kampus\\Kampus\\Kampus.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Kampus.csproj",
+        "projectUniqueName": "C:\\Users\\Mohamed\\Desktop\\Kampus\\Kampus\\Kampus\\Kampus.csproj",
         "projectName": "Kampus",
-        "projectPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\Kampus.csproj",
+        "projectPath": "C:\\Users\\Mohamed\\Desktop\\Kampus\\Kampus\\Kampus\\Kampus.csproj",
         "packagesPath": "C:\\Users\\Mohamed\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Mohamed\\Documents\\Visual Programming\\Kampus App V3\\Kampus-Stage3\\Kampus-App\\Kampus\\obj\\",
-=======
-    "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Kampus.csproj": {}
-  },
-  "projects": {
-    "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Kampus.csproj": {
-      "version": "1.0.0",
-      "restore": {
-        "projectUniqueName": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Kampus.csproj",
-        "projectName": "Kampus",
-        "projectPath": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\Kampus.csproj",
-        "packagesPath": "C:\\Users\\Mohamed\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Mohamed\\Documents\\10010101101\\Visual Programming\\Project\\Kampus\\Kampus\\obj\\",
->>>>>>> Stashed changes
+        "outputPath": "C:\\Users\\Mohamed\\Desktop\\Kampus\\Kampus\\Kampus\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Mohamed\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -68,7 +54,7 @@
             },
             "Microsoft.Data.Sqlite": {
               "target": "Package",
-              "version": "[10.0.0, )"
+              "version": "[11.0.1, )"
             }
           },
           "imports": [

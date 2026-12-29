@@ -1,15 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
   <ItemGroup>
     <Compile Update="Auth\AdminSetupForm.cs">
       <SubType>Form</SubType>
     </Compile>
-<<<<<<< Updated upstream
-=======
     <Compile Update="Auth\AuthPage.cs">
       <SubType>UserControl</SubType>
     </Compile>
->>>>>>> Stashed changes
     <Compile Update="Auth\BrandPanel.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -19,11 +17,6 @@
     <Compile Update="Auth\LoginForm.cs">
       <SubType>Form</SubType>
     </Compile>
-<<<<<<< Updated upstream
-    <Compile Update="Auth\RegisterForm.cs">
-      <SubType>Form</SubType>
-    </Compile>
-=======
     <Compile Update="Auth\LoginPage.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -33,24 +26,12 @@
     <Compile Update="Auth\RegisterPage.cs">
       <SubType>UserControl</SubType>
     </Compile>
->>>>>>> Stashed changes
     <Compile Update="Controls\CardPanel.cs">
       <SubType>Component</SubType>
     </Compile>
     <Compile Update="Controls\ProfileHeader.cs">
       <SubType>Component</SubType>
     </Compile>
-<<<<<<< Updated upstream
-    <Compile Update="Controls\ResponsiveGrid.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Update="Dialogs\PostDetailDialog.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Update="Dialogs\RecordEditor.cs">
-      <SubType>Form</SubType>
-    </Compile>
-=======
     <Compile Update="Controls\RecordCard.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -96,7 +77,6 @@
     <Compile Update="Dialogs\TransportRouteForm.cs">
       <SubType>Form</SubType>
     </Compile>
->>>>>>> Stashed changes
     <Compile Update="KampusInterface.cs">
       <SubType>Form</SubType>
     </Compile>
